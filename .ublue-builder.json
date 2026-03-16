@@ -1,0 +1,23 @@
+{
+  "method": "containerfile",
+  "base_image_uri": "ghcr.io/ublue-os/bluefin:stable",
+  "base_image_name": "Bluefin (GNOME)",
+  "repo_name": "bluefin-image",
+  "image_desc": "My bluefin image",
+  "packages": [
+    "extremetuxracer",
+    "nethack"
+  ],
+  "copr_repos": [],
+  "services": [],
+  "removed_packages": [],
+  "signing_enabled": true,
+  "github_user": "Suvalis",
+  "scanned_packages": [
+    "extremetuxracer",
+    "nethack"
+  ],
+  "scanned_removed": [],
+  "tool_version": "0.8 beta",
+  "state_version": 1
+}
